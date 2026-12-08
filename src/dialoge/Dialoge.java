@@ -1,7 +1,7 @@
 package dialoge;
 import java.awt.EventQueue;
-
 import javax.swing.*;
+import javax.swing.UIManager.LookAndFeelInfo;
 import javax.swing.border.EmptyBorder;
 
 public class Dialoge extends JFrame {
