@@ -288,7 +288,8 @@ public class Dialoge extends JFrame {
 				    "╠══════════════════════════╣\n" +
 				    " Version: " + options[auswahl] + "\n" +
 				    " Passagiere: " + anzahl + "\n" +
-				    " Preis pro Person: " + preisProPerson + " €\n" +
+				    " Preis pro Person: " + String.format("%.2f", preisProPerson) + " €\n" +
+					" Gesamtpreis: " + preisProPerson * anzahl + " €\n" +
 				    "╚══════════════════════════╝";
 			
 			if(auswahl == 0) {
