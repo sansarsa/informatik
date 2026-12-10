@@ -1,4 +1,6 @@
 package dialoge;
+
+import java.awt.Color;
 import java.awt.EventQueue;
 import javax.swing.*;
 import javax.swing.UIManager.LookAndFeelInfo;
@@ -325,6 +327,11 @@ public class Dialoge extends JFrame {
 		
 		
 		try {
+			
+			UIManager.put("nimbusBase", new Color(16, 255, 203));
+			UIManager.put("nimbusBlueGrey", new Color(0, 139, 139));
+			UIManager.put("control", new Color(241, 242, 238));
+			
 		    for (LookAndFeelInfo info : UIManager.getInstalledLookAndFeels()) {
 		        if ("Nimbus".equals(info.getName())) {
 		            UIManager.setLookAndFeel(info.getClassName());
