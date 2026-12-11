@@ -328,9 +328,9 @@ public class Dialoge extends JFrame {
 		
 		try {
 			
-			UIManager.put("nimbusBase", new Color(16, 255, 203));
-			UIManager.put("nimbusBlueGrey", new Color(0, 139, 139));
-			UIManager.put("control", new Color(241, 242, 238));
+			UIManager.put("nimbusBase", new Color(0, 0, 128));
+			UIManager.put("nimbusBlueGrey", new Color(250, 128, 114));
+			UIManager.put("control", new Color(248, 248, 255));
 			
 		    for (LookAndFeelInfo info : UIManager.getInstalledLookAndFeels()) {
 		        if ("Nimbus".equals(info.getName())) {
